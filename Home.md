@@ -857,7 +857,6 @@ report.addError("Method: " + methodName +" does not
 exist");
 
 
-![](https://web-api.textin.com/ocr_image/external/5ee8bb420929bf02.jpg)
 
 
 
